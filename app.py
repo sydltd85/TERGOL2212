@@ -1,1 +1,3 @@
-API_KEY="demo-fake-key-123"
+import os
+
+api_key = os.environ["API_KEY"]
